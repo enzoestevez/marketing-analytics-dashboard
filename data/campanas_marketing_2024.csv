@@ -1,0 +1,385 @@
+fecha,mes,temporada,semana,campaña,canal,tipo_campaña,publico,region,gasto_ars,impresiones,clicks,conversiones,ingresos_ars,ctr_pct,cvr_pct,cpa_ars,roas,cpc_ars,cpm_ars
+2024-01-01,1,Enero,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,57879,154884,4644,151,2973827,3.0,3.25,383,51.38,12.5,374
+2024-01-08,1,Enero,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,54461,152621,3666,103,1920693,2.4,2.81,529,35.27,14.9,357
+2024-01-15,1,Enero,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,56697,146217,4470,175,3029229,3.06,3.92,324,53.43,12.7,388
+2024-01-22,1,Enero,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,60345,158063,4887,173,3343535,3.09,3.53,349,55.41,12.3,382
+2024-01-01,1,Enero,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,81068,261578,4599,78,1271567,1.76,1.7,1039,15.69,17.6,310
+2024-01-08,1,Enero,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,82324,254560,3560,41,556108,1.4,1.14,2008,6.76,23.1,323
+2024-01-15,1,Enero,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,82878,252883,3763,59,916443,1.49,1.56,1405,11.06,22.0,328
+2024-01-22,1,Enero,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Rosario,71530,224481,4119,66,1003531,1.83,1.6,1084,14.03,17.4,319
+2024-01-01,1,Enero,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Interior,67247,186638,3702,84,1563468,1.98,2.26,801,23.25,18.2,360
+2024-01-08,1,Enero,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,72385,213529,5042,105,1981500,2.36,2.09,689,27.37,14.4,339
+2024-01-15,1,Enero,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,66649,212674,4331,83,1858219,2.04,1.91,803,27.88,15.4,313
+2024-01-22,1,Enero,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,54960,168242,3843,73,1307060,2.28,1.89,753,23.78,14.3,327
+2024-01-01,1,Enero,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,45051,28591,2074,111,1969293,7.25,5.33,406,43.71,21.7,1576
+2024-01-08,1,Enero,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,33319,19783,1658,97,1797748,8.38,5.87,343,53.96,20.1,1684
+2024-01-15,1,Enero,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,39926,25376,2027,95,1657237,7.99,4.67,420,41.51,19.7,1573
+2024-01-22,1,Enero,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Interior,41613,25089,1813,86,1293394,7.23,4.75,484,31.08,23.0,1659
+2024-01-01,1,Enero,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,50574,23498,1099,32,446676,4.68,2.89,1580,8.83,46.0,2152
+2024-01-08,1,Enero,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Mendoza,44587,20968,874,22,321772,4.17,2.54,2027,7.22,51.0,2126
+2024-01-15,1,Enero,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,47177,24456,935,19,329497,3.82,2.0,2483,6.98,50.5,1929
+2024-01-22,1,Enero,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,44321,21184,847,20,289921,4.0,2.39,2216,6.54,52.3,2092
+2024-01-01,1,Enero,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,58670,43733,2956,81,1100649,6.76,2.75,724,18.76,19.8,1342
+2024-01-08,1,Enero,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,67828,48019,2905,85,1323458,6.05,2.94,798,19.51,23.3,1413
+2024-01-15,1,Enero,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,60923,42421,2766,87,1408086,6.52,3.13,700,23.11,22.0,1436
+2024-01-22,1,Enero,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,70364,47274,2616,75,1067111,5.53,2.85,938,15.17,26.9,1488
+2024-01-01,1,Enero,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Mendoza,89027,423784,3441,16,250841,0.81,0.47,5564,2.82,25.9,210
+2024-01-08,1,Enero,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,112008,477125,3801,19,259682,0.8,0.49,5895,2.32,29.5,235
+2024-01-15,1,Enero,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Interior,89423,420693,3320,18,279659,0.79,0.54,4968,3.13,26.9,213
+2024-01-22,1,Enero,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,91686,399167,3642,19,268694,0.91,0.52,4826,2.93,25.2,230
+2024-01-01,1,Enero,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,27460,63821,687,9,121396,1.08,1.31,3051,4.42,40.0,430
+2024-01-08,1,Enero,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,30133,62261,835,9,138062,1.34,1.09,3348,4.58,36.1,484
+2024-01-15,1,Enero,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,30223,71115,778,10,140593,1.09,1.22,3022,4.65,38.8,425
+2024-01-22,1,Enero,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Interior,31074,71118,744,8,134355,1.05,1.04,3884,4.32,41.8,437
+2024-02-01,2,Febrero,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,53775,161008,5023,196,3417526,3.12,3.89,274,63.55,10.7,334
+2024-02-08,2,Febrero,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,68288,206112,6038,209,4048307,2.93,3.46,327,59.28,11.3,331
+2024-02-15,2,Febrero,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,60959,160183,3956,174,2960879,2.47,4.4,350,48.57,15.4,381
+2024-02-22,2,Febrero,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,66753,179850,5018,196,3821053,2.79,3.91,341,57.24,13.3,371
+2024-02-01,2,Febrero,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,79561,265639,4425,59,936237,1.67,1.33,1348,11.77,18.0,300
+2024-02-08,2,Febrero,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,80592,273703,4910,65,1053295,1.79,1.32,1240,13.07,16.4,294
+2024-02-15,2,Febrero,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,77969,265428,4624,70,1150529,1.74,1.51,1114,14.76,16.9,294
+2024-02-22,2,Febrero,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Interior,86029,292213,4544,63,866653,1.56,1.4,1366,10.07,18.9,294
+2024-02-01,2,Febrero,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Interior,79160,251973,4537,132,2533673,1.8,2.91,600,32.01,17.4,314
+2024-02-08,2,Febrero,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,78070,225471,5143,120,2614368,2.28,2.33,651,33.49,15.2,346
+2024-02-15,2,Febrero,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,64445,187309,4282,102,1806786,2.29,2.39,632,28.04,15.1,344
+2024-02-22,2,Febrero,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,71390,206601,4523,116,2587904,2.19,2.56,615,36.25,15.8,346
+2024-02-01,2,Febrero,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,47676,27134,2626,114,1755860,9.68,4.33,418,36.83,18.2,1757
+2024-02-08,2,Febrero,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Rosario,43118,25918,2127,108,1727921,8.21,5.09,399,40.07,20.3,1664
+2024-02-15,2,Febrero,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,35618,22121,2017,126,2072199,9.12,6.25,283,58.18,17.7,1610
+2024-02-22,2,Febrero,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,40607,25721,2330,110,1784407,9.06,4.7,369,43.94,17.4,1579
+2024-02-01,2,Febrero,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,47122,23261,1106,27,458958,4.75,2.44,1745,9.74,42.6,2026
+2024-02-08,2,Febrero,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,44996,21731,894,23,369737,4.11,2.56,1956,8.22,50.3,2071
+2024-02-15,2,Febrero,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,50269,26748,1223,25,348886,4.57,2.03,2011,6.94,41.1,1879
+2024-02-22,2,Febrero,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,55408,28817,1273,27,388281,4.42,2.15,2052,7.01,43.5,1923
+2024-02-01,2,Febrero,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,72341,47178,2804,93,1249607,5.94,3.33,778,17.27,25.8,1533
+2024-02-08,2,Febrero,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,74780,48205,3162,102,1339354,6.56,3.22,733,17.91,23.6,1551
+2024-02-15,2,Febrero,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Mendoza,67623,43930,2478,101,1449197,5.64,4.06,670,21.43,27.3,1539
+2024-02-22,2,Febrero,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Córdoba,77183,57918,3948,151,2304724,6.82,3.83,511,29.86,19.5,1333
+2024-02-01,2,Febrero,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,117249,548190,4352,21,276165,0.79,0.48,5583,2.36,26.9,214
+2024-02-08,2,Febrero,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,111030,481616,3365,16,211727,0.7,0.48,6939,1.91,33.0,231
+2024-02-15,2,Febrero,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,99088,459733,3906,15,205343,0.85,0.4,6606,2.07,25.4,216
+2024-02-22,2,Febrero,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,99073,474707,3893,19,288774,0.82,0.49,5214,2.91,25.4,209
+2024-02-01,2,Febrero,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,31233,71499,949,11,161793,1.33,1.15,2839,5.18,32.9,437
+2024-02-08,2,Febrero,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,31840,66903,787,8,115281,1.18,1.05,3980,3.62,40.5,476
+2024-02-15,2,Febrero,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,31989,66183,823,8,116948,1.24,0.92,3999,3.66,38.9,483
+2024-02-22,2,Febrero,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,27537,60210,625,7,97734,1.04,1.2,3934,3.55,44.1,457
+2024-03-01,3,Marzo,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,73188,215810,5594,191,3041434,2.59,3.41,383,41.56,13.1,339
+2024-03-08,3,Marzo,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,75970,222288,6507,271,5404369,2.93,4.16,280,71.14,11.7,342
+2024-03-15,3,Marzo,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,55295,159024,4538,151,2848115,2.85,3.32,366,51.51,12.2,348
+2024-03-22,3,Marzo,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,63341,166416,5106,243,3962598,3.07,4.76,261,62.56,12.4,381
+2024-03-01,3,Marzo,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,95676,301101,5128,76,1192152,1.7,1.49,1259,12.46,18.7,318
+2024-03-08,3,Marzo,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,89219,290088,4114,83,1329451,1.42,2.01,1075,14.9,21.7,308
+2024-03-15,3,Marzo,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Interior,92075,287155,5076,87,1181455,1.77,1.71,1058,12.83,18.1,321
+2024-03-22,3,Marzo,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Mendoza,99728,315836,5408,110,1558953,1.71,2.03,907,15.63,18.4,316
+2024-03-01,3,Marzo,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,74038,230324,4501,125,2698439,1.95,2.77,592,36.45,16.4,321
+2024-03-08,3,Marzo,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,80448,245604,4970,99,2146773,2.02,2.0,813,26.69,16.2,328
+2024-03-15,3,Marzo,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Interior,67286,214141,4768,122,2153144,2.23,2.56,552,32.0,14.1,314
+2024-03-22,3,Marzo,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Rosario,66613,208094,4620,130,2594273,2.22,2.8,512,38.95,14.4,320
+2024-03-01,3,Marzo,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,39852,23170,2018,102,1746868,8.71,5.07,391,43.83,19.7,1720
+2024-03-08,3,Marzo,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,46850,27080,2130,100,1574574,7.87,4.69,468,33.61,22.0,1730
+2024-03-15,3,Marzo,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,41173,23583,1995,128,2424903,8.46,6.42,322,58.9,20.6,1746
+2024-03-22,3,Marzo,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,38752,22237,1708,72,1234028,7.68,4.2,538,31.84,22.7,1743
+2024-03-01,3,Marzo,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,62662,29458,1374,36,607915,4.66,2.64,1741,9.7,45.6,2127
+2024-03-08,3,Marzo,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,51567,23933,1138,29,484250,4.76,2.55,1778,9.39,45.3,2155
+2024-03-15,3,Marzo,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,45652,21545,922,24,416097,4.28,2.55,1902,9.11,49.5,2119
+2024-03-22,3,Marzo,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Mendoza,60662,29000,1226,33,504468,4.23,2.65,1838,8.32,49.5,2092
+2024-03-01,3,Marzo,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,88797,63248,4136,151,2035948,6.54,3.65,588,22.93,21.5,1404
+2024-03-08,3,Marzo,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,76938,50195,2605,79,1171291,5.19,3.02,974,15.22,29.5,1533
+2024-03-15,3,Marzo,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Córdoba,75252,52289,3369,138,2139227,6.44,4.09,545,28.43,22.3,1439
+2024-03-22,3,Marzo,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,80084,56458,3596,156,2439322,6.37,4.34,513,30.46,22.3,1418
+2024-03-01,3,Marzo,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,104292,474511,3555,16,234143,0.75,0.45,6518,2.25,29.3,220
+2024-03-08,3,Marzo,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,120686,506630,3494,18,241254,0.69,0.53,6705,2.0,34.5,238
+2024-03-15,3,Marzo,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,103580,471718,4284,30,437366,0.91,0.71,3453,4.22,24.2,220
+2024-03-22,3,Marzo,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,96709,445740,4011,21,300021,0.9,0.53,4605,3.1,24.1,217
+2024-03-01,3,Marzo,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,34211,73257,924,11,158260,1.26,1.22,3110,4.63,37.0,467
+2024-03-08,3,Marzo,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Interior,34923,77446,917,12,172365,1.18,1.35,2910,4.94,38.1,451
+2024-03-15,3,Marzo,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,36868,83156,1011,12,166504,1.22,1.23,3072,4.52,36.5,443
+2024-03-22,3,Marzo,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,38751,81209,989,15,221658,1.22,1.48,2583,5.72,39.2,477
+2024-04-01,4,Abril,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,65116,174720,4391,218,3973208,2.51,4.96,299,61.02,14.8,373
+2024-04-08,4,Abril,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,78299,205819,6337,304,5756461,3.08,4.8,258,73.52,12.4,380
+2024-04-15,4,Abril,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,71535,192085,5461,248,4915973,2.84,4.54,288,68.72,13.1,372
+2024-04-22,4,Abril,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Mendoza,74211,217432,5933,318,5734630,2.73,5.36,233,77.27,12.5,341
+2024-04-01,4,Abril,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,95528,330091,5265,76,1150556,1.6,1.44,1257,12.04,18.1,289
+2024-04-08,4,Abril,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,99997,310866,4509,83,1266453,1.45,1.83,1205,12.66,22.2,322
+2024-04-15,4,Abril,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Mendoza,110018,363618,6361,91,1418624,1.75,1.43,1209,12.89,17.3,303
+2024-04-22,4,Abril,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,103025,329801,5420,103,1683750,1.64,1.9,1000,16.34,19.0,312
+2024-04-01,4,Abril,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Interior,81933,242259,5324,125,2481694,2.2,2.35,655,30.29,15.4,338
+2024-04-08,4,Abril,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,77425,245348,5697,178,3457480,2.32,3.12,435,44.66,13.6,316
+2024-04-15,4,Abril,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Interior,87611,243316,4448,133,2928721,1.83,2.98,659,33.43,19.7,360
+2024-04-22,4,Abril,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,78242,239749,5597,143,2993162,2.33,2.56,547,38.26,14.0,326
+2024-04-01,4,Abril,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Rosario,39323,23121,1756,114,1968664,7.6,6.47,345,50.06,22.4,1701
+2024-04-08,4,Abril,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,44366,27129,2127,123,1911902,7.84,5.78,361,43.09,20.9,1635
+2024-04-15,4,Abril,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,39653,24951,2376,137,2137822,9.52,5.75,289,53.91,16.7,1589
+2024-04-22,4,Abril,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,44830,26572,2089,139,2192420,7.86,6.67,323,48.91,21.5,1687
+2024-04-01,4,Abril,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,58418,29559,1425,34,587450,4.82,2.38,1718,10.06,41.0,1976
+2024-04-08,4,Abril,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Mendoza,56441,29325,1065,31,480123,3.63,2.9,1821,8.51,53.0,1925
+2024-04-15,4,Abril,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,55942,27310,1194,37,597968,4.37,3.11,1512,10.69,46.9,2048
+2024-04-22,4,Abril,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,61417,32691,1433,41,626474,4.38,2.86,1498,10.2,42.9,1879
+2024-04-01,4,Abril,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Interior,84739,61666,3396,96,1405165,5.51,2.82,883,16.58,25.0,1374
+2024-04-08,4,Abril,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,87733,59025,3951,159,2475086,6.69,4.04,552,28.21,22.2,1486
+2024-04-15,4,Abril,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Interior,85340,56304,3915,139,2123958,6.95,3.54,614,24.89,21.8,1516
+2024-04-22,4,Abril,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,90266,66125,3445,137,1964944,5.21,3.98,659,21.77,26.2,1365
+2024-04-01,4,Abril,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Mendoza,126817,610879,4313,23,285294,0.71,0.54,5514,2.25,29.4,208
+2024-04-08,4,Abril,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,112688,471657,4140,30,400061,0.88,0.72,3756,3.55,27.2,239
+2024-04-15,4,Abril,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,102804,462072,3250,23,293844,0.7,0.72,4470,2.86,31.6,222
+2024-04-22,4,Abril,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,129059,573251,4919,27,370278,0.86,0.55,4780,2.87,26.2,225
+2024-04-01,4,Abril,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Mendoza,39782,80977,934,12,199464,1.15,1.27,3315,5.01,42.6,491
+2024-04-08,4,Abril,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,33938,80372,924,13,180483,1.15,1.36,2611,5.32,36.7,422
+2024-04-15,4,Abril,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,41421,93192,1151,13,208422,1.23,1.12,3186,5.03,36.0,444
+2024-04-22,4,Abril,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,31693,72683,796,10,163309,1.09,1.24,3169,5.15,39.8,436
+2024-05-01,5,Hot Sale,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,112100,331879,8302,558,9442937,2.5,6.72,201,84.24,13.5,338
+2024-05-08,5,Hot Sale,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,127446,373406,9633,528,8760969,2.58,5.48,241,68.74,13.2,341
+2024-05-15,5,Hot Sale,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,145595,406117,12320,841,13717646,3.03,6.83,173,94.22,11.8,359
+2024-05-22,5,Hot Sale,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,153170,454058,12795,736,14723381,2.82,5.75,208,96.12,12.0,337
+2024-05-01,5,Hot Sale,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,191588,612127,10998,251,3386202,1.8,2.29,763,17.67,17.4,313
+2024-05-08,5,Hot Sale,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,171120,551821,8366,242,3656621,1.52,2.89,707,21.37,20.5,310
+2024-05-15,5,Hot Sale,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,197895,669010,11189,287,4533172,1.67,2.57,690,22.91,17.7,296
+2024-05-22,5,Hot Sale,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Rosario,180439,573109,8939,195,2873588,1.56,2.18,925,15.93,20.2,315
+2024-05-01,5,Hot Sale,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Rosario,153082,427439,9870,326,5888704,2.31,3.3,470,38.47,15.5,358
+2024-05-08,5,Hot Sale,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Rosario,161408,488995,9744,369,7120693,1.99,3.79,437,44.12,16.6,330
+2024-05-15,5,Hot Sale,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,162445,523858,11332,505,10288874,2.16,4.46,322,63.34,14.3,310
+2024-05-22,5,Hot Sale,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,144506,457474,9225,383,7796225,2.02,4.16,377,53.95,15.7,316
+2024-05-01,5,Hot Sale,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Mendoza,97459,59538,5277,481,9019069,8.86,9.11,203,92.54,18.5,1637
+2024-05-08,5,Hot Sale,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,83538,48591,3932,282,5219549,8.09,7.16,296,62.48,21.2,1719
+2024-05-15,5,Hot Sale,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,85473,47433,4329,329,5485390,9.13,7.59,260,64.18,19.7,1802
+2024-05-22,5,Hot Sale,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,86664,52561,3911,336,5242350,7.44,8.59,258,60.49,22.2,1649
+2024-05-01,5,Hot Sale,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,116594,58163,2400,91,1496803,4.13,3.78,1281,12.84,48.6,2005
+2024-05-08,5,Hot Sale,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,110311,55038,2427,85,1284382,4.41,3.51,1298,11.64,45.5,2004
+2024-05-15,5,Hot Sale,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,92019,43339,1687,65,888469,3.89,3.88,1416,9.66,54.5,2123
+2024-05-22,5,Hot Sale,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Mendoza,103856,51930,2399,110,1529893,4.62,4.58,944,14.73,43.3,2000
+2024-05-01,5,Hot Sale,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,147861,109499,6831,340,5177879,6.24,4.98,435,35.02,21.6,1350
+2024-05-08,5,Hot Sale,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,137775,101092,6385,343,5474554,6.32,5.37,402,39.74,21.6,1363
+2024-05-15,5,Hot Sale,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,171207,120304,7109,353,4921352,5.91,4.96,485,28.75,24.1,1423
+2024-05-22,5,Hot Sale,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Mendoza,135049,94685,6479,354,5413113,6.84,5.46,381,40.08,20.8,1426
+2024-05-01,5,Hot Sale,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,222135,951190,7843,70,1016576,0.82,0.89,3173,4.58,28.3,234
+2024-05-08,5,Hot Sale,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,241811,1133395,8928,90,1279502,0.79,1.01,2687,5.29,27.1,213
+2024-05-15,5,Hot Sale,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,229329,974348,6785,67,893611,0.7,0.98,3423,3.9,33.8,235
+2024-05-22,5,Hot Sale,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Mendoza,189445,845944,5868,58,729513,0.69,0.99,3266,3.85,32.3,224
+2024-05-01,5,Hot Sale,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,76269,166791,2034,48,788408,1.22,2.36,1589,10.34,37.5,457
+2024-05-08,5,Hot Sale,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Mendoza,73349,160739,1727,33,447896,1.07,1.91,2223,6.11,42.5,456
+2024-05-15,5,Hot Sale,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,67610,140949,1563,34,502585,1.11,2.19,1989,7.43,43.3,480
+2024-05-22,5,Hot Sale,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,62298,135055,1542,32,513319,1.14,2.08,1947,8.24,40.4,461
+2024-06-01,6,Junio,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Mendoza,61023,164963,4929,173,3417684,2.99,3.52,353,56.01,12.4,370
+2024-06-08,6,Junio,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,60137,164338,5247,218,3822250,3.19,4.15,276,63.56,11.5,366
+2024-06-15,6,Junio,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,71879,210653,6452,245,4758170,3.06,3.79,293,66.2,11.1,341
+2024-06-22,6,Junio,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,70806,195827,5256,194,3224035,2.68,3.7,365,45.53,13.5,362
+2024-06-01,6,Junio,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Rosario,99296,299321,4182,70,949487,1.4,1.68,1419,9.56,23.7,332
+2024-06-08,6,Junio,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,93936,292744,5058,77,1120827,1.73,1.52,1220,11.93,18.6,321
+2024-06-15,6,Junio,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,105847,320585,5033,81,1266427,1.57,1.61,1307,11.96,21.0,330
+2024-06-22,6,Junio,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,95877,304299,4918,66,1063329,1.62,1.35,1453,11.09,19.5,315
+2024-06-01,6,Junio,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,85567,276598,5742,123,2390257,2.08,2.14,696,27.93,14.9,309
+2024-06-08,6,Junio,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,86211,243669,4733,129,2811653,1.94,2.72,668,32.61,18.2,354
+2024-06-15,6,Junio,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,70654,204673,4637,114,2501784,2.27,2.45,620,35.41,15.2,345
+2024-06-22,6,Junio,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,69867,207962,4170,97,1731996,2.01,2.32,720,24.79,16.8,336
+2024-06-01,6,Junio,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Rosario,39406,21859,2098,140,2465658,9.6,6.67,281,62.57,18.8,1803
+2024-06-08,6,Junio,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,41156,25468,1930,101,1695820,7.58,5.24,407,41.2,21.3,1616
+2024-06-15,6,Junio,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,40555,24523,2227,110,1695501,9.08,4.92,369,41.81,18.2,1654
+2024-06-22,6,Junio,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,40349,25348,2127,86,1604158,8.39,4.02,469,39.76,19.0,1592
+2024-06-01,6,Junio,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,46347,21852,898,23,334303,4.11,2.56,2015,7.21,51.6,2121
+2024-06-08,6,Junio,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,60898,28343,1200,26,450231,4.23,2.16,2342,7.39,50.7,2149
+2024-06-15,6,Junio,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,54274,29226,1137,24,397759,3.89,2.09,2261,7.33,47.7,1857
+2024-06-22,6,Junio,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Mendoza,60061,31161,1243,27,423122,3.99,2.21,2224,7.04,48.3,1927
+2024-06-01,6,Junio,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,71526,51633,3274,125,1622449,6.34,3.83,572,22.68,21.8,1385
+2024-06-08,6,Junio,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Interior,71789,47836,2517,86,1251604,5.26,3.42,835,17.43,28.5,1501
+2024-06-15,6,Junio,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,81876,54481,3181,103,1624617,5.84,3.24,795,19.84,25.7,1503
+2024-06-22,6,Junio,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Córdoba,75223,54706,3732,112,1808639,6.82,3.0,672,24.04,20.2,1375
+2024-06-01,6,Junio,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Mendoza,109459,516299,4412,22,315573,0.85,0.5,4975,2.88,24.8,212
+2024-06-08,6,Junio,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,103260,476634,3592,18,247532,0.75,0.5,5737,2.4,28.7,217
+2024-06-15,6,Junio,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Interior,111304,489052,4497,18,281032,0.92,0.41,6184,2.52,24.8,228
+2024-06-22,6,Junio,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,96001,452816,3818,23,294394,0.84,0.6,4174,3.07,25.1,212
+2024-06-01,6,Junio,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,34975,80374,926,9,137179,1.15,0.99,3886,3.92,37.8,435
+2024-06-08,6,Junio,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,35888,82277,1009,14,204861,1.23,1.36,2563,5.71,35.6,436
+2024-06-15,6,Junio,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,34187,75200,872,9,127282,1.16,1.07,3799,3.72,39.2,455
+2024-06-22,6,Junio,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,33504,78621,941,11,178972,1.2,1.21,3046,5.34,35.6,426
+2024-07-01,7,Liquidacion,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,102055,294072,9088,457,7924781,3.09,5.02,223,77.65,11.2,347
+2024-07-08,7,Liquidacion,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,105887,306531,9683,608,11715411,3.16,6.28,174,110.64,10.9,345
+2024-07-15,7,Liquidacion,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Mendoza,85390,250200,6010,300,5230109,2.4,5.0,285,61.25,14.2,341
+2024-07-22,7,Liquidacion,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,94273,255910,8239,490,8874393,3.22,5.95,192,94.14,11.4,368
+2024-07-01,7,Liquidacion,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Mendoza,162290,531155,8371,166,2397082,1.58,1.99,978,14.77,19.4,306
+2024-07-08,7,Liquidacion,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,142512,490060,7682,194,2599500,1.57,2.53,735,18.24,18.6,291
+2024-07-15,7,Liquidacion,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Mendoza,125196,414045,6319,139,2282621,1.53,2.2,901,18.23,19.8,302
+2024-07-22,7,Liquidacion,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,133029,400163,6024,137,2056269,1.51,2.27,971,15.46,22.1,332
+2024-07-01,7,Liquidacion,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,125932,391133,8473,281,5705808,2.17,3.32,448,45.31,14.9,322
+2024-07-08,7,Liquidacion,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,100714,305853,6714,210,4115919,2.2,3.13,480,40.87,15.0,329
+2024-07-15,7,Liquidacion,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,107503,346073,7230,275,5744188,2.09,3.81,391,53.43,14.9,311
+2024-07-22,7,Liquidacion,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Rosario,98832,295749,5659,170,3247067,1.91,3.01,581,32.85,17.5,334
+2024-07-01,7,Liquidacion,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,72938,41177,3364,283,4602144,8.17,8.4,258,63.1,21.7,1771
+2024-07-08,7,Liquidacion,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Mendoza,56990,33046,2711,193,3082778,8.2,7.12,295,54.09,21.0,1725
+2024-07-15,7,Liquidacion,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,59801,34805,3192,225,3838517,9.17,7.05,266,64.19,18.7,1718
+2024-07-22,7,Liquidacion,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,65598,39393,3817,223,3657158,9.69,5.83,294,55.75,17.2,1665
+2024-07-01,7,Liquidacion,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Mendoza,83741,41673,1770,76,1158472,4.25,4.28,1102,13.83,47.3,2009
+2024-07-08,7,Liquidacion,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,84590,41622,1785,61,957577,4.29,3.41,1387,11.32,47.4,2032
+2024-07-15,7,Liquidacion,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,79205,42702,1891,63,1087840,4.43,3.33,1257,13.73,41.9,1855
+2024-07-22,7,Liquidacion,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,93619,48719,1861,62,961018,3.82,3.32,1510,10.27,50.3,1922
+2024-07-01,7,Liquidacion,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Córdoba,106377,73951,4655,203,2821968,6.29,4.35,524,26.53,22.9,1438
+2024-07-08,7,Liquidacion,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,111482,75531,4381,252,3682361,5.8,5.75,442,33.03,25.4,1476
+2024-07-15,7,Liquidacion,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,109122,78510,5479,280,4349158,6.98,5.12,390,39.86,19.9,1390
+2024-07-22,7,Liquidacion,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,121802,91633,6064,257,3795933,6.62,4.24,474,31.16,20.1,1329
+2024-07-01,7,Liquidacion,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,170400,781490,6892,40,584290,0.88,0.58,4260,3.43,24.7,218
+2024-07-08,7,Liquidacion,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,167993,733434,5254,35,479460,0.72,0.67,4800,2.85,32.0,229
+2024-07-15,7,Liquidacion,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,186874,782038,5577,41,549899,0.71,0.73,4558,2.94,33.5,239
+2024-07-22,7,Liquidacion,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,156515,750760,5722,37,551814,0.76,0.65,4230,3.53,27.4,208
+2024-07-01,7,Liquidacion,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Interior,55383,115843,1284,23,322219,1.11,1.81,2408,5.82,43.1,478
+2024-07-08,7,Liquidacion,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,47837,108693,1233,19,314665,1.13,1.5,2518,6.58,38.8,440
+2024-07-15,7,Liquidacion,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,Mendoza,51140,110342,1515,25,415915,1.37,1.63,2046,8.13,33.8,463
+2024-07-22,7,Liquidacion,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,51649,110835,1307,19,283569,1.18,1.46,2718,5.49,39.5,466
+2024-08-01,8,Agosto,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,68933,181811,5267,234,3951656,2.9,4.43,295,57.33,13.1,379
+2024-08-08,8,Agosto,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,62195,171730,5122,180,3450548,2.98,3.51,346,55.48,12.1,362
+2024-08-15,8,Agosto,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Interior,66140,198082,6176,265,4425937,3.12,4.29,250,66.92,10.7,334
+2024-08-22,8,Agosto,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Interior,67437,176420,5050,204,3868629,2.86,4.03,331,57.37,13.4,382
+2024-08-01,8,Agosto,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,108933,330503,5954,94,1375143,1.8,1.59,1159,12.62,18.3,330
+2024-08-08,8,Agosto,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Interior,110186,373849,5101,91,1236352,1.36,1.78,1211,11.22,21.6,295
+2024-08-15,8,Agosto,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,89352,285648,5172,100,1488487,1.81,1.94,894,16.66,17.3,313
+2024-08-22,8,Agosto,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,84362,259474,3761,55,882572,1.45,1.47,1534,10.46,22.4,325
+2024-08-01,8,Agosto,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Rosario,82986,264774,6106,132,2378157,2.31,2.16,629,28.66,13.6,313
+2024-08-08,8,Agosto,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Interior,66635,191846,3740,73,1548916,1.95,1.95,913,23.24,17.8,347
+2024-08-15,8,Agosto,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,65273,200634,4457,98,1780413,2.22,2.21,666,27.28,14.6,325
+2024-08-22,8,Agosto,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,76820,237966,4714,99,2177745,1.98,2.11,776,28.35,16.3,323
+2024-08-01,8,Agosto,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,41595,23572,2153,107,1782262,9.13,4.98,389,42.85,19.3,1765
+2024-08-08,8,Agosto,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,43675,25024,1966,113,2093030,7.86,5.74,387,47.92,22.2,1745
+2024-08-15,8,Agosto,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,39603,24006,1772,101,1719261,7.38,5.67,392,43.41,22.3,1650
+2024-08-22,8,Agosto,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,39418,22199,1720,88,1349132,7.75,5.12,448,34.23,22.9,1776
+2024-08-01,8,Agosto,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,58765,29179,1063,26,432685,3.64,2.4,2260,7.36,55.3,2014
+2024-08-08,8,Agosto,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Interior,55250,27971,1015,26,360807,3.63,2.57,2125,6.53,54.4,1975
+2024-08-15,8,Agosto,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Interior,64319,29750,1215,28,461689,4.09,2.32,2297,7.18,52.9,2162
+2024-08-22,8,Agosto,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,60797,29827,1392,38,571421,4.67,2.7,1600,9.4,43.7,2038
+2024-08-01,8,Agosto,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,82943,56646,3122,103,1503838,5.51,3.3,805,18.13,26.6,1464
+2024-08-08,8,Agosto,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Mendoza,67463,45701,2933,82,1198113,6.42,2.79,823,17.76,23.0,1476
+2024-08-15,8,Agosto,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,70744,52987,3450,94,1464237,6.51,2.72,753,20.7,20.5,1335
+2024-08-22,8,Agosto,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,76797,51230,2751,85,1261425,5.37,3.1,903,16.43,27.9,1499
+2024-08-01,8,Agosto,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,95908,413241,3026,18,225174,0.73,0.61,5328,2.35,31.7,232
+2024-08-08,8,Agosto,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,107370,469165,3864,23,308141,0.82,0.59,4668,2.87,27.8,229
+2024-08-15,8,Agosto,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Mendoza,95565,416316,2892,18,274965,0.69,0.61,5309,2.88,33.0,230
+2024-08-22,8,Agosto,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,112426,544147,4930,26,388968,0.91,0.52,4324,3.46,22.8,207
+2024-08-01,8,Agosto,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,33741,77252,920,11,157109,1.19,1.18,3067,4.66,36.7,437
+2024-08-08,8,Agosto,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,38037,89945,1098,13,182966,1.22,1.19,2926,4.81,34.6,423
+2024-08-15,8,Agosto,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,38276,78716,1008,12,169998,1.28,1.22,3190,4.44,38.0,486
+2024-08-22,8,Agosto,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Mendoza,34242,78487,1005,14,208961,1.28,1.35,2446,6.1,34.1,436
+2024-09-01,9,Septiembre,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,62578,187474,5977,244,4918589,3.19,4.08,256,78.6,10.5,334
+2024-09-08,9,Septiembre,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,63087,188376,5357,242,4231239,2.84,4.52,261,67.07,11.8,335
+2024-09-15,9,Septiembre,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Mendoza,68199,190874,4701,202,3609376,2.46,4.3,338,52.92,14.5,357
+2024-09-22,9,Septiembre,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Interior,76423,216125,5545,193,3274543,2.57,3.48,396,42.85,13.8,354
+2024-09-01,9,Septiembre,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Rosario,95920,298589,4605,80,1199799,1.54,1.74,1199,12.51,20.8,321
+2024-09-08,9,Septiembre,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Rosario,109001,374838,6252,94,1297730,1.67,1.5,1160,11.91,17.4,291
+2024-09-15,9,Septiembre,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,91391,311959,5054,91,1220441,1.62,1.8,1004,13.35,18.1,293
+2024-09-22,9,Septiembre,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Rosario,110513,368599,5743,116,1627847,1.56,2.03,953,14.73,19.2,300
+2024-09-01,9,Septiembre,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,68101,208155,4590,120,2390326,2.21,2.61,568,35.1,14.8,327
+2024-09-08,9,Septiembre,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,64196,193494,3789,111,1962734,1.96,2.93,578,30.57,16.9,332
+2024-09-15,9,Septiembre,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,87190,245123,4524,111,2055861,1.85,2.46,785,23.58,19.3,356
+2024-09-22,9,Septiembre,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,83344,244953,4999,119,2660021,2.04,2.39,700,31.92,16.7,340
+2024-09-01,9,Septiembre,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,48720,30907,2832,153,2525632,9.16,5.41,318,51.84,17.2,1576
+2024-09-08,9,Septiembre,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Mendoza,38666,23199,1933,100,1726870,8.33,5.16,387,44.66,20.0,1667
+2024-09-15,9,Septiembre,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,38258,21895,2067,130,2197005,9.44,6.28,294,57.43,18.5,1747
+2024-09-22,9,Septiembre,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Interior,43439,26328,1924,137,2225304,7.31,7.1,317,51.23,22.6,1650
+2024-09-01,9,Septiembre,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Mendoza,61162,30083,1103,28,406968,3.67,2.52,2184,6.65,55.5,2033
+2024-09-08,9,Septiembre,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,55007,28628,1073,36,588020,3.75,3.35,1528,10.69,51.3,1921
+2024-09-15,9,Septiembre,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,63991,33729,1349,33,567338,4.0,2.44,1939,8.87,47.4,1897
+2024-09-22,9,Septiembre,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,59665,32184,1348,29,497090,4.19,2.14,2057,8.33,44.3,1854
+2024-09-01,9,Septiembre,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,80939,57733,3837,146,1904642,6.65,3.81,554,23.53,21.1,1402
+2024-09-08,9,Septiembre,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,90296,61353,3301,100,1383277,5.38,3.03,903,15.32,27.4,1472
+2024-09-15,9,Septiembre,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,74530,51744,3208,95,1220882,6.2,2.96,785,16.38,23.2,1440
+2024-09-22,9,Septiembre,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Mendoza,72761,49997,2859,97,1266311,5.72,3.4,750,17.4,25.4,1455
+2024-09-01,9,Septiembre,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,128718,548609,4232,23,306631,0.77,0.55,5596,2.38,30.4,235
+2024-09-08,9,Septiembre,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,102603,460549,3217,16,210377,0.7,0.49,6413,2.05,31.9,223
+2024-09-15,9,Septiembre,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Mendoza,111464,485911,4411,21,302481,0.91,0.47,5308,2.71,25.3,229
+2024-09-22,9,Septiembre,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Interior,116679,555257,5074,23,308141,0.91,0.46,5073,2.64,23.0,210
+2024-09-01,9,Septiembre,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,37090,87718,987,12,179612,1.12,1.26,3091,4.84,37.6,423
+2024-09-08,9,Septiembre,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Córdoba,36692,79340,842,10,153320,1.06,1.24,3669,4.18,43.6,462
+2024-09-15,9,Septiembre,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,41633,91030,1161,15,213732,1.28,1.26,2776,5.13,35.9,457
+2024-09-22,9,Septiembre,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,39587,87082,1087,14,217997,1.25,1.27,2828,5.51,36.4,455
+2024-10-01,10,Octubre,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,85784,239397,6504,243,4815311,2.72,3.74,353,56.13,13.2,358
+2024-10-08,10,Octubre,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,73740,219538,6215,301,4878344,2.83,4.84,245,66.16,11.9,336
+2024-10-15,10,Octubre,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,79159,205484,6588,284,4988843,3.21,4.31,279,63.02,12.0,385
+2024-10-22,10,Octubre,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,76680,206416,5798,244,4476873,2.81,4.21,314,58.38,13.2,371
+2024-10-01,10,Octubre,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,108284,351420,5624,89,1182670,1.6,1.58,1217,10.92,19.3,308
+2024-10-08,10,Octubre,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,97082,332567,4749,87,1291010,1.43,1.84,1116,13.3,20.4,292
+2024-10-15,10,Octubre,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,103871,342851,5188,83,1337684,1.51,1.6,1251,12.88,20.0,303
+2024-10-22,10,Octubre,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,117235,355005,6505,107,1479599,1.83,1.65,1096,12.62,18.0,330
+2024-10-01,10,Octubre,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,81072,239521,4554,144,2833091,1.9,3.15,563,34.95,17.8,338
+2024-10-08,10,Octubre,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,86860,255945,5705,126,2672606,2.23,2.2,689,30.77,15.2,339
+2024-10-15,10,Octubre,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,78881,224790,4474,103,1942508,1.99,2.31,766,24.63,17.6,351
+2024-10-22,10,Octubre,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,85169,260057,5604,148,3205456,2.15,2.64,575,37.64,15.2,328
+2024-10-01,10,Octubre,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,50279,30720,2286,127,1960991,7.44,5.57,396,39.0,22.0,1637
+2024-10-08,10,Octubre,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,44665,26448,2004,121,1901863,7.58,6.01,369,42.58,22.3,1689
+2024-10-15,10,Octubre,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,54387,32919,2789,153,2485253,8.47,5.48,355,45.7,19.5,1652
+2024-10-22,10,Octubre,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,39841,22514,2095,135,2297995,9.3,6.43,295,57.68,19.0,1770
+2024-10-01,10,Octubre,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,67502,33690,1238,29,477663,3.67,2.31,2328,7.08,54.5,2004
+2024-10-08,10,Octubre,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,55140,27382,1234,37,580344,4.51,3.01,1490,10.52,44.7,2014
+2024-10-15,10,Octubre,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Córdoba,58510,28632,1319,34,554697,4.61,2.57,1721,9.48,44.4,2044
+2024-10-22,10,Octubre,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,72131,37516,1480,41,627833,3.95,2.79,1759,8.7,48.7,1923
+2024-10-01,10,Octubre,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,101596,74254,4172,162,2398568,5.62,3.87,627,23.61,24.4,1368
+2024-10-08,10,Octubre,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,87451,57682,3209,110,1426322,5.56,3.42,795,16.31,27.3,1516
+2024-10-15,10,Octubre,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Interior,80884,58467,3341,113,1779287,5.71,3.4,716,22.0,24.2,1383
+2024-10-22,10,Octubre,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,98042,71766,4928,179,2824141,6.87,3.64,548,28.81,19.9,1366
+2024-10-01,10,Octubre,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Córdoba,137990,653591,5639,31,432902,0.86,0.56,4451,3.14,24.5,211
+2024-10-08,10,Octubre,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,115174,529364,4718,23,323207,0.89,0.49,5008,2.81,24.4,218
+2024-10-15,10,Octubre,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Rosario,145116,634977,4322,26,384331,0.68,0.59,5581,2.65,33.6,229
+2024-10-22,10,Octubre,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,118972,497969,4025,22,302799,0.81,0.55,5408,2.55,29.6,239
+2024-10-01,10,Octubre,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,36363,80996,991,14,202124,1.22,1.45,2597,5.56,36.7,449
+2024-10-08,10,Octubre,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,36745,80316,855,11,162675,1.06,1.3,3340,4.43,43.0,458
+2024-10-15,10,Octubre,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,45100,93377,1171,13,215252,1.25,1.09,3469,4.77,38.5,483
+2024-10-22,10,Octubre,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,40145,94025,1015,12,171598,1.08,1.19,3345,4.27,39.6,427
+2024-11-01,11,Black Friday,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Rosario,144033,371099,10318,735,12360601,2.78,7.12,196,85.82,14.0,388
+2024-11-08,11,Black Friday,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,138027,416661,11395,821,13255848,2.73,7.21,168,96.04,12.1,331
+2024-11-15,11,Black Friday,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,152916,454265,11335,826,15771348,2.5,7.29,185,103.14,13.5,337
+2024-11-22,11,Black Friday,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,167606,432389,12652,849,16097809,2.93,6.71,197,96.05,13.2,388
+2024-11-01,11,Black Friday,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,198518,671845,9417,247,3929475,1.4,2.62,804,19.79,21.1,295
+2024-11-08,11,Black Friday,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,198896,599789,8955,273,4147478,1.49,3.05,729,20.85,22.2,332
+2024-11-15,11,Black Friday,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,222369,751189,12590,393,5920111,1.68,3.12,566,26.62,17.7,296
+2024-11-22,11,Black Friday,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Córdoba,207837,707421,12863,369,5020569,1.82,2.87,563,24.16,16.2,294
+2024-11-01,11,Black Friday,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,183013,591810,14046,600,13039144,2.37,4.27,305,71.25,13.0,309
+2024-11-08,11,Black Friday,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,AMBA,167861,540200,12264,527,9446030,2.27,4.29,319,56.27,13.7,311
+2024-11-15,11,Black Friday,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Rosario,154912,465228,10147,419,8209917,2.18,4.13,370,53.0,15.3,333
+2024-11-22,11,Black Friday,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,152695,441775,8748,422,7838797,1.98,4.83,362,51.34,17.5,346
+2024-11-01,11,Black Friday,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Rosario,99380,62820,5630,499,8887488,8.96,8.87,199,89.43,17.7,1582
+2024-11-08,11,Black Friday,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Rosario,97896,58122,4871,460,7462076,8.38,9.44,213,76.22,20.1,1684
+2024-11-15,11,Black Friday,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Rosario,105366,65258,4988,529,9042653,7.64,10.61,199,85.82,21.1,1615
+2024-11-22,11,Black Friday,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,95806,60069,4752,503,9108040,7.91,10.59,190,95.07,20.2,1595
+2024-11-01,11,Black Friday,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,123054,63617,2733,110,1686667,4.3,4.01,1119,13.71,45.0,1934
+2024-11-08,11,Black Friday,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,120338,57811,2139,110,1796161,3.7,5.14,1094,14.93,56.3,2082
+2024-11-15,11,Black Friday,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Interior,129984,62336,2596,107,1519220,4.16,4.11,1215,11.69,50.1,2085
+2024-11-22,11,Black Friday,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,141885,73674,3019,143,2171952,4.1,4.74,992,15.31,47.0,1926
+2024-11-01,11,Black Friday,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Interior,162620,113871,7784,397,6176961,6.84,5.1,410,37.98,20.9,1428
+2024-11-08,11,Black Friday,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,193581,130787,8803,469,6887152,6.73,5.33,413,35.58,22.0,1480
+2024-11-15,11,Black Friday,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Rosario,157978,112756,6804,460,6659372,6.03,6.76,343,42.15,23.2,1401
+2024-11-22,11,Black Friday,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,169190,113603,5904,416,5645466,5.2,7.04,407,33.37,28.7,1489
+2024-11-01,11,Black Friday,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,284161,1176726,9858,124,1830667,0.84,1.25,2292,6.44,28.8,241
+2024-11-08,11,Black Friday,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,Interior,247155,1033880,9504,95,1200094,0.92,1.0,2602,4.86,26.0,239
+2024-11-15,11,Black Friday,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,277443,1223023,11177,100,1264114,0.91,0.9,2774,4.56,24.8,227
+2024-11-22,11,Black Friday,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,267328,1190462,10850,89,1174527,0.91,0.82,3004,4.39,24.6,225
+2024-11-01,11,Black Friday,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,87743,187415,2095,46,640769,1.12,2.2,1907,7.3,41.9,468
+2024-11-08,11,Black Friday,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,76420,167211,1950,42,700253,1.17,2.16,1820,9.16,39.2,457
+2024-11-15,11,Black Friday,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,70936,147510,1869,45,706894,1.27,2.43,1576,9.97,38.0,481
+2024-11-22,11,Black Friday,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,AMBA,79975,168857,1939,44,688066,1.15,2.27,1818,8.6,41.2,474
+2024-12-01,12,Navidad,1,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Mendoza,182544,507214,15259,873,15570851,3.01,5.72,209,85.3,12.0,360
+2024-12-08,12,Navidad,2,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,159117,479927,11949,806,14063149,2.49,6.74,197,88.38,13.3,332
+2024-12-15,12,Navidad,3,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,AMBA,165142,485536,11645,747,14744871,2.4,6.41,221,89.29,14.2,340
+2024-12-22,12,Navidad,4,Meta - Retargeting Compradores,Meta Ads,Retargeting,Compradores previos,Córdoba,158634,432204,10441,833,13799239,2.42,7.98,190,86.99,15.2,367
+2024-12-01,12,Navidad,1,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,233819,770154,11113,283,3926270,1.44,2.55,826,16.79,21.0,304
+2024-12-08,12,Navidad,2,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,260218,798828,11996,289,4387736,1.5,2.41,900,16.86,21.7,326
+2024-12-15,12,Navidad,3,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,Rosario,211385,718063,11578,309,4971132,1.61,2.67,684,23.52,18.3,294
+2024-12-22,12,Navidad,4,Meta - Prospecting 25-34,Meta Ads,Prospecting,25-34 años,AMBA,255817,824445,13130,461,6918972,1.59,3.51,555,27.05,19.5,310
+2024-12-01,12,Navidad,1,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Córdoba,163622,521949,11877,437,9771036,2.28,3.68,374,59.72,13.8,313
+2024-12-08,12,Navidad,2,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,211487,593869,13058,626,13470374,2.2,4.79,338,63.69,16.2,356
+2024-12-15,12,Navidad,3,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Mendoza,158361,501422,11469,565,12219971,2.29,4.92,280,77.17,13.8,316
+2024-12-22,12,Navidad,4,Meta - Lookalike Clientes VIP,Meta Ads,Lookalike,Similar a clientes VIP,Interior,178898,553664,13071,517,10837712,2.36,3.95,346,60.58,13.7,323
+2024-12-01,12,Navidad,1,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Córdoba,103665,67056,6352,641,10397620,9.47,10.08,162,100.3,16.3,1546
+2024-12-08,12,Navidad,2,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,92520,55747,4029,414,6533738,7.23,10.27,223,70.62,23.0,1660
+2024-12-15,12,Navidad,3,Google - Search Branded,Google Ads,Search,Búsqueda de marca,Rosario,118810,69274,5044,578,10809915,7.28,11.46,206,90.98,23.6,1715
+2024-12-22,12,Navidad,4,Google - Search Branded,Google Ads,Search,Búsqueda de marca,AMBA,124400,73130,7040,750,11529158,9.63,10.65,166,92.68,17.7,1701
+2024-12-01,12,Navidad,1,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Interior,133191,69705,3332,145,2071765,4.78,4.35,919,15.55,40.0,1911
+2024-12-08,12,Navidad,2,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,149148,71272,3073,145,2143300,4.31,4.73,1029,14.37,48.5,2093
+2024-12-15,12,Navidad,3,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,AMBA,132874,71207,2893,165,2843030,4.06,5.69,805,21.4,45.9,1866
+2024-12-22,12,Navidad,4,Google - Search Competencia,Google Ads,Search,Búsqueda competencia,Rosario,149914,71610,3067,181,2563538,4.28,5.91,828,17.1,48.9,2093
+2024-12-01,12,Navidad,1,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Mendoza,173401,128864,6891,510,7641879,5.35,7.4,340,44.07,25.2,1346
+2024-12-08,12,Navidad,2,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,185085,120600,6820,340,4339916,5.65,4.99,544,23.45,27.1,1535
+2024-12-15,12,Navidad,3,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,Córdoba,218065,152477,8963,630,8261172,5.88,7.03,346,37.88,24.3,1430
+2024-12-22,12,Navidad,4,Google - Shopping Temporada,Google Ads,Shopping,Intención de compra,AMBA,218143,144458,7685,539,7430806,5.32,7.01,405,34.06,28.4,1510
+2024-12-01,12,Navidad,1,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,287235,1266801,10840,92,1411068,0.86,0.85,3122,4.91,26.5,227
+2024-12-08,12,Navidad,2,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,278419,1158868,10502,94,1439100,0.91,0.89,2962,5.17,26.5,240
+2024-12-15,12,Navidad,3,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,235100,1091330,9312,87,1149382,0.85,0.94,2702,4.89,25.2,215
+2024-12-22,12,Navidad,4,Meta - Video Awareness,Meta Ads,Awareness,Broad 18-45,AMBA,258629,1227116,8797,70,962973,0.72,0.8,3695,3.72,29.4,211
+2024-12-01,12,Navidad,1,Google - Display Retargeting,Google Ads,Display,Visitantes web,Mendoza,86950,176774,1912,41,553294,1.08,2.16,2121,6.36,45.5,492
+2024-12-08,12,Navidad,2,Google - Display Retargeting,Google Ads,Display,Visitantes web,Mendoza,83573,188598,1986,44,610085,1.05,2.2,1899,7.3,42.1,443
+2024-12-15,12,Navidad,3,Google - Display Retargeting,Google Ads,Display,Visitantes web,Rosario,81904,179181,1974,40,536876,1.1,2.05,2048,6.55,41.5,457
+2024-12-22,12,Navidad,4,Google - Display Retargeting,Google Ads,Display,Visitantes web,Mendoza,89083,197282,2702,54,820420,1.37,2.01,1650,9.21,33.0,452
